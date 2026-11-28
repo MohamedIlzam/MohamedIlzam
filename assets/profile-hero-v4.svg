@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" role="img" aria-labelledby="title desc">
+<title id="title">Mohamed Ilzam — Software Engineering, Artificial Intelligence and Distributed Systems</title>
+<desc id="desc">Computer Science undergraduate at SLIIT. Animated network illustration.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0b101a"/><stop offset="1" stop-color="#111d30"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#58a6ff" stop-opacity=".24"/><stop offset="1" stop-color="#58a6ff" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#91b9e8" stroke-opacity=".07"/></pattern>
+ <linearGradient id="accent"><stop stop-color="#58a6ff"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+ <clipPath id="clip"><rect width="1000" height="300" rx="20"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+ <rect width="1000" height="300" fill="url(#bg)"/>
+ <rect width="1000" height="300" fill="url(#grid)"/>
+ <circle cx="838" cy="125" r="210" fill="url(#glow)"><animate attributeName="opacity" values=".65;1;.65" dur="6s" repeatCount="indefinite"/></circle>
+ <rect x="1" y="1" width="998" height="298" rx="19" fill="none" stroke="#314159"/>
+ <g font-family="ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif">
+ <rect x="38" y="37" width="5" height="20" rx="2" fill="#79c0ff"/>
+ <text x="55" y="52" font-size="13" font-weight="600" letter-spacing="2.2" fill="#a0b4ce">COMPUTER SCIENCE UNDERGRADUATE / SLIIT</text>
+ <text x="38" y="111" font-size="56" font-weight="750" fill="#f0f6fc" letter-spacing="-2">Mohamed Ilzam</text>
+ <text x="40" y="152" font-size="22" font-weight="600" fill="#a6ceff">Software Engineering · Artificial Intelligence</text>
+ <text x="40" y="181" font-size="22" font-weight="600" fill="#a6ceff">Distributed Systems</text>
+ <text x="40" y="222" font-size="16" fill="#a7b6ca">Building reliable software and data-grounded AI applications.</text>
+ <text x="40" y="251" font-size="13" fill="#8e9fb7" font-family="monospace">BACKEND  /  SYSTEMS  /  CLOUD  /  APPLIED AI</text>
+ </g>
+ <g transform="translate(715 37)" stroke-linecap="round">
+ <path d="M110 28L24 85L110 145L196 85Z M110 145V200 M24 85L196 85 M110 28V145" stroke="#42658d" stroke-width="1.5" fill="none"/>
+ <path d="M110 28L24 85L110 145L196 85L110 28" stroke="#79c0ff" stroke-width="2" stroke-dasharray="10 120" fill="none"><animate attributeName="stroke-dashoffset" from="130" to="0" dur="3s" repeatCount="indefinite"/></path>
+ <g fill="#121e30" stroke="#6da6e3" stroke-width="1.6">
+ <rect x="92" y="10" width="36" height="36" rx="8"/><rect x="6" y="67" width="36" height="36" rx="8"/><rect x="178" y="67" width="36" height="36" rx="8"/><rect x="92" y="127" width="36" height="36" rx="8"/><rect x="92" y="182" width="36" height="36" rx="8"/>
+ </g>
+ <g fill="#a6ceff" font-size="10" font-weight="700" font-family="monospace" text-anchor="middle">
+ <text x="110" y="31">API</text><text x="24" y="89">SYS</text><text x="196" y="89">AI</text><text x="110" y="149">DATA</text><text x="110" y="204">CI</text>
+ </g>
+ <circle r="4" fill="#c6dfff"><animateMotion path="M110 28L196 85L110 145L110 200" dur="4s" repeatCount="indefinite"/></circle>
+ <circle r="4" fill="#a78bfa"><animateMotion path="M110 28L24 85L110 145" dur="3s" repeatCount="indefinite"/></circle>
+ </g>
+ <rect x="38" y="274" width="924" height="2" rx="1" fill="#26374d"/>
+ <rect x="38" y="274" width="180" height="2" rx="1" fill="url(#accent)"><animate attributeName="x" values="38;782;38" dur="9s" repeatCount="indefinite"/></rect>
+</g>
+</svg>
