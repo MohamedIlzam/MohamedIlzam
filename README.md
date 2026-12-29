@@ -96,6 +96,14 @@ Contributed secured account workflows, REST modules, driver–vehicle relationsh
     <tr>
       <td nowrap>
         <img src="./assets/logos/openclaw.svg" width="26" height="26" align="absmiddle" alt="OpenClaw logo" />&nbsp;&nbsp;<strong>OpenClaw</strong><br/>
+        <sub><a href="https://github.com/openclaw/openclaw/pull/232153">PR #232153</a></sub>
+      </td>
+      <td>Stopped unsolicited <code>subagent_settle</code> creator wakes when async follow-ups finish in independent <code>sessions_create</code> sessions (closes <code>#232078</code>), with unit and Gateway E2E coverage.</td>
+      <td align="center"><img src="https://img.shields.io/badge/Merged-2da44e?style=flat-square" alt="Merged" /></td>
+    </tr>
+    <tr>
+      <td nowrap>
+        <img src="./assets/logos/openclaw.svg" width="26" height="26" align="absmiddle" alt="OpenClaw logo" />&nbsp;&nbsp;<strong>OpenClaw</strong><br/>
         <sub><a href="https://github.com/openclaw/openclaw/pull/229292">PR #229292</a> · <a href="https://github.com/openclaw/openclaw/pull/226249">orig. #226249</a></sub>
       </td>
       <td>Diagnosed a missing-credential crash in scoped auth-profile lookups (<code>#226056</code>), supplied a compiled CLI reproduction, and co-authored the regression test landed in the prepared-reader fix on <code>main</code>.</td>
@@ -139,14 +147,6 @@ Contributed secured account workflows, REST modules, driver–vehicle relationsh
     </tr>
   </thead>
   <tbody>
-    <tr>
-      <td nowrap>
-        <img src="./assets/logos/openclaw.svg" width="26" height="26" align="absmiddle" alt="OpenClaw logo" />&nbsp;&nbsp;<strong>OpenClaw</strong><br/>
-        <sub><a href="https://github.com/openclaw/openclaw/pull/232153">PR #232153</a></sub>
-      </td>
-      <td>Stop waking a session's creator when async follow-ups finish in an independent session.</td>
-      <td align="center"><img src="https://img.shields.io/badge/Open-334155?style=flat-square" alt="Open" /></td>
-    </tr>
     <tr>
       <td nowrap>
         <img src="./assets/logos/wso2.png" width="26" height="26" align="absmiddle" alt="WSO2 logo" />&nbsp;&nbsp;<strong>WSO2 Carbon API Management</strong><br/>
