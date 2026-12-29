@@ -3,13 +3,14 @@
 </p>
 
 <p align="center">
+  <a href="https://mohamedilzam.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-mohamedilzam.vercel.app-101413?style=flat-square&amp;logo=vercel&amp;logoColor=a4e6c5" alt="Portfolio"/></a>
   <a href="https://linkedin.com/in/ilzam-ibrahim"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:mohammedilzam0@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-334155?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="Email"/></a>
 </p>
 
 ## About me
 
-I'm a BSc (Hons) Computer Science undergraduate at SLIIT, interested in building reliable software, understanding distributed-system trade-offs, and integrating AI into real applications. I enjoy working across backend services, application architecture, automated testing and deployment.
+I'm a BSc (Hons) Computer Science undergraduate at SLIIT, building reliable backend and distributed systems, grounded applied-AI features, and tested full-stack applications. I actively contribute to upstream open-source projects across TypeScript, Go, Java, and Python—focusing on end-to-end reproduction, security invariants, and regression coverage.
 
 I'm currently exploring software engineering and applied AI internship opportunities.
 
@@ -37,7 +38,7 @@ My contributions include tenant-scoped lifecycle and approval workflows, SHA-256
 
 `.NET 9` · `C#` · `React` · `MySQL` · `Kafka` · `Azure` · `Selenium`
 
-[Source code](https://github.com/Shajeeve567/Custodian---Client-Life-Cycle-Management-Platform) · [Live demo](https://custodian-blue.vercel.app/)
+[Source code](https://github.com/Shajeeve567/Custodian---Client-Life-Cycle-Management-Platform) · [Live demo](https://custodian-client-life-cycle-managem.vercel.app/)
 
 ### 02 · Distributed Messaging System
 
@@ -81,12 +82,105 @@ Contributed secured account workflows, REST modules, driver–vehicle relationsh
 
 ## Open-source contributions
 
-| Upstream project | Submitted contribution |
-| :--- | :--- |
-| **[Pylint / Pyreverse — PR #11834](https://github.com/pylint-dev/pylint/pull/11834)** | Recursive subclass visualization via `--all-derived`, including multiple/diamond inheritance cases, regression tests and documentation. |
-| **[Cognee Community — PR #196](https://github.com/topoteretes/cognee-community/pull/196)** | Nuclino data-source connector with workspace discovery, incremental synchronization and upstream deletion propagation. |
+### Merged
 
-See the linked pull requests for current maintainer review and merge status.
+<table>
+  <thead>
+    <tr>
+      <th align="left">Project</th>
+      <th align="left">Contribution</th>
+      <th align="center">Status</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td nowrap>
+        <img src="./assets/logos/openclaw.svg" width="26" height="26" align="absmiddle" alt="OpenClaw logo" />&nbsp;&nbsp;<strong>OpenClaw</strong><br/>
+        <sub><a href="https://github.com/openclaw/openclaw/pull/229292">PR #229292</a> · <a href="https://github.com/openclaw/openclaw/pull/226249">orig. #226249</a></sub>
+      </td>
+      <td>Diagnosed a missing-credential crash in scoped auth-profile lookups (<code>#226056</code>), supplied a compiled CLI reproduction, and co-authored the regression test landed in the prepared-reader fix on <code>main</code>.</td>
+      <td align="center"><img src="https://img.shields.io/badge/Merged-Co--authored-2da44e?style=flat-square" alt="Merged, co-authored" /></td>
+    </tr>
+    <tr>
+      <td nowrap>
+        <img src="./assets/logos/wso2.png" width="26" height="26" align="absmiddle" alt="WSO2 logo" />&nbsp;&nbsp;<strong>WSO2 Gateway Controllers</strong><br/>
+        <sub><a href="https://github.com/wso2/gateway-controllers/pull/498">PR #498</a></sub>
+      </td>
+      <td>Fixed whitespace-only segments between punctuation marks being counted as phantom sentences in Go <code>sentence-count-guardrail</code> validation (<code>wso2/api-platform#4600</code>), with regression tests.</td>
+      <td align="center"><img src="https://img.shields.io/badge/Merged-2da44e?style=flat-square" alt="Merged" /></td>
+    </tr>
+    <tr>
+      <td nowrap>
+        <img src="./assets/logos/wso2.png" width="26" height="26" align="absmiddle" alt="WSO2 logo" />&nbsp;&nbsp;<strong>WSO2 Gateway Controllers</strong><br/>
+        <sub><a href="https://github.com/wso2/gateway-controllers/pull/537">PR #537</a></sub>
+      </td>
+      <td>Updated <code>host-rewrite</code> v1.0 &amp; v1.1 docs to document <code>:</code> in allowed host characters, matching the validation schema for <code>host:port</code> values (<code>wso2/api-platform#4355</code>).</td>
+      <td align="center"><img src="https://img.shields.io/badge/Merged-2da44e?style=flat-square" alt="Merged" /></td>
+    </tr>
+    <tr>
+      <td nowrap>
+        <img src="./assets/logos/opencourtvision.svg" width="26" height="26" align="absmiddle" alt="OpenCourtVision logo" />&nbsp;&nbsp;<strong>OpenCourtVision</strong><br/>
+        <sub><a href="https://github.com/voantony/OpenCourtVision/pull/96">PR #96</a></sub>
+      </td>
+      <td>Implemented regression tests protecting human-corrected scores during AI rescoring, validating input immutability and model-write restrictions through mutation testing.</td>
+      <td align="center"><img src="https://img.shields.io/badge/Merged-2da44e?style=flat-square" alt="Merged" /></td>
+    </tr>
+  </tbody>
+</table>
+
+### Open / under review
+
+<table>
+  <thead>
+    <tr>
+      <th align="left">Project</th>
+      <th align="left">Submitted contribution</th>
+      <th align="center">Status</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td nowrap>
+        <img src="./assets/logos/openclaw.svg" width="26" height="26" align="absmiddle" alt="OpenClaw logo" />&nbsp;&nbsp;<strong>OpenClaw</strong><br/>
+        <sub><a href="https://github.com/openclaw/openclaw/pull/232153">PR #232153</a></sub>
+      </td>
+      <td>Stop waking a session's creator when async follow-ups finish in an independent session.</td>
+      <td align="center"><img src="https://img.shields.io/badge/Open-334155?style=flat-square" alt="Open" /></td>
+    </tr>
+    <tr>
+      <td nowrap>
+        <img src="./assets/logos/wso2.png" width="26" height="26" align="absmiddle" alt="WSO2 logo" />&nbsp;&nbsp;<strong>WSO2 Carbon API Management</strong><br/>
+        <sub><a href="https://github.com/wso2/carbon-apimgt/pull/14099">PR #14099</a> · <a href="https://github.com/wso2/carbon-apimgt/pull/14075">PR #14075</a></sub>
+      </td>
+      <td>Fixed Model Failover reusing stale AWS SigV4 headers on retry (<code>#14099</code>) and MCP server endpoint-security custom parameter handling &amp; credential validation (<code>#14075</code>).</td>
+      <td align="center"><img src="https://img.shields.io/badge/Open-334155?style=flat-square" alt="Open" /></td>
+    </tr>
+    <tr>
+      <td nowrap>
+        <img src="./assets/logos/wso2.png" width="26" height="26" align="absmiddle" alt="WSO2 logo" />&nbsp;&nbsp;<strong>WSO2 Carbon Identity Framework</strong><br/>
+        <sub><a href="https://github.com/wso2/carbon-identity-framework/pull/8480">PR #8480</a></sub>
+      </td>
+      <td>Fixed missing deleted users in role-membership audit logs while preserving username masking, verified with regression tests and live SOAP reproduction.</td>
+      <td align="center"><img src="https://img.shields.io/badge/Open-334155?style=flat-square" alt="Open" /></td>
+    </tr>
+    <tr>
+      <td nowrap>
+        <img src="./assets/logos/pylint.png" width="26" height="26" align="absmiddle" alt="Pylint logo" />&nbsp;&nbsp;<strong>Pylint / Pyreverse</strong><br/>
+        <sub><a href="https://github.com/pylint-dev/pylint/pull/11834">PR #11834</a></sub>
+      </td>
+      <td>Recursive subclass visualization via <code>--all-derived</code>, including multiple/diamond inheritance cases, regression tests, and docs.</td>
+      <td align="center"><img src="https://img.shields.io/badge/Open-334155?style=flat-square" alt="Open" /></td>
+    </tr>
+    <tr>
+      <td nowrap>
+        <img src="./assets/logos/cognee.png" width="26" height="26" align="absmiddle" alt="Cognee Community logo" />&nbsp;&nbsp;<strong>Cognee Community</strong><br/>
+        <sub><a href="https://github.com/topoteretes/cognee-community/pull/196">PR #196</a></sub>
+      </td>
+      <td>Nuclino data-source connector with workspace discovery, incremental synchronization, and upstream deletion propagation.</td>
+      <td align="center"><img src="https://img.shields.io/badge/Open-334155?style=flat-square" alt="Open" /></td>
+    </tr>
+  </tbody>
+</table>
 
 ## Technologies
 
@@ -96,14 +190,15 @@ See the linked pull requests for current maintainer review and merge status.
 ![C%23](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
 ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-334155?style=flat-square)
 
 | Area | Tools and frameworks |
 | :--- | :--- |
-| Backend | ASP.NET Core, Spring Boot, NestJS, REST, gRPC |
+| Backend | ASP.NET Core, Spring Boot, NestJS, Node.js, REST, gRPC |
 | Frontend | React, Next.js, Tailwind CSS |
-| Data & messaging | PostgreSQL, MySQL, Redis, pgvector, Kafka, Prisma, JPA |
+| Data & messaging | PostgreSQL, MySQL, Redis, pgvector, Kafka, Azure Event Hubs, Prisma, JPA |
 | AI & algorithms | Gemini, LLM tool calling, RAG, Expectimax |
 | Cloud & delivery | Docker, Azure, GitHub Actions, Vercel, Render |
 | Testing | Selenium, Cypress, Jest, pytest |
